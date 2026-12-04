@@ -13,6 +13,7 @@ Something is missing? Read the [contribution guide](contributing.md) and open a 
 ## Start here
 
 - [Lots of Sounds](https://www.lotsofsounds.com/?utm_source=github&utm_medium=awesome&utm_campaign=awesome-video-editing) - More than 12,000 CC0 sound effects. You can search them in the browser, from an API or from an AI agent (MCP). No credit needed. `Free plan`
+- [React Video Editor](https://www.reactvideoeditor.com/?utm_source=github&utm_medium=awesome&utm_campaign=awesome-video-editing) - Build your own video editor. Add a full editor with a timeline, captions and export to your React or Next.js app. `Free plan`
 - [Free sound effects for video](https://github.com/editin-labs/free-sound-effects-for-video) - 57 CC0 sound effects for edits (whooshes, clicks, pops, risers, glitches) as 48 kHz WAV files that start on the cut. `OSS`
 - [Video safe zones](https://github.com/editin-labs/video-safe-zones) - Safe zone overlays for TikTok, Reels and Shorts, and a cheat sheet of video sizes. `OSS`
 
@@ -28,6 +29,7 @@ Something is missing? Read the [contribution guide](contributing.md) and open a 
 - [Stock footage and images](#stock-footage-and-images)
 - [Screen recording and live streams](#screen-recording-and-live-streams)
 - [Video from code](#video-from-code)
+- [Build your own video editor](#build-your-own-video-editor)
 - [AI agents and MCP servers](#ai-agents-and-mcp-servers)
 - [Convert, compress and cut](#convert-compress-and-cut)
 - [Guides and specs](#guides-and-specs)
@@ -127,6 +129,15 @@ Something is missing? Read the [contribution guide](contributing.md) and open a 
 - [MoviePy](https://github.com/Zulko/moviepy) - Edit video with Python. `OSS`
 - [editly](https://github.com/mifi/editly) - Make videos from a JSON file or from JavaScript. `OSS`
 - [auto-editor](https://github.com/WyattBlue/auto-editor) - Cuts the silent parts of a video for you. `OSS`
+
+## Build your own video editor
+
+- [React Video Editor](https://www.reactvideoeditor.com/?utm_source=github&utm_medium=awesome&utm_campaign=awesome-video-editing) - A complete video editor for React and Next.js apps: timeline, tracks, captions, effects and export, made with Remotion. You get the full source code. RVE Pro adds more features. `Free plan`
+- [Free React Video Editor](https://github.com/reactvideoeditor/free-react-video-editor) - The free, open source version of React Video Editor. Start your own editor from it. `OSS`
+- [React Video Editor agent skills](https://github.com/reactvideoeditor/react-video-editor-agent-skills) - Skills that help Claude Code, Cursor, Codex and GitHub Copilot build a browser video editor with React Video Editor. `OSS`
+- [Clippkit](https://www.clippkit.com/?utm_source=github&utm_medium=awesome&utm_campaign=awesome-video-editing) - Video components for Remotion: intros, text effects, transitions and full scenes, like a UI library for video. `OSS`
+- [Remotion Templates](https://github.com/reactvideoeditor/remotion-templates) - Free Remotion effects and animations that you can copy into your project. `OSS`
+- [OpenCut](https://github.com/OpenCut-app/OpenCut) - An open source browser editor. Read its code to see how a web editor works. `OSS`
 
 ## AI agents and MCP servers
 
