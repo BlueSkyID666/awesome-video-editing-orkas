@@ -93,6 +93,8 @@ Something is missing? Read the [contribution guide](contributing.md) and open a 
 - [WhisperX](https://github.com/m-bain/whisperX) - Whisper with exact word times and speaker labels. Good for word-by-word captions. `OSS`
 - [Subtitle Edit](https://github.com/SubtitleEdit/subtitleedit) - Make, sync and translate subtitles. `OSS`
 - [Aegisub](https://github.com/TypesettingTools/Aegisub) - Styled subtitles and karaoke captions (.ass). `OSS`
+- [Subtitle translator](https://editin.app/tools/subtitle-translator?utm_source=github&utm_medium=awesome&utm_campaign=awesome-video-editing) - Translate an SRT or VTT file into 21 languages in the browser. The times stay the same. `Free`
+- [TikTok and YouTube transcript](https://editin.app/tools/transcript?utm_source=github&utm_medium=awesome&utm_campaign=awesome-video-editing) - Get the full transcript of a TikTok or YouTube video, with times, from its link. `Free`
 
 ## Fonts
 
@@ -155,6 +157,7 @@ Something is missing? Read the [contribution guide](contributing.md) and open a 
 ## Guides and specs
 
 - [Video safe zones](https://github.com/editin-labs/video-safe-zones) - Safe zone overlays and pixel margins for TikTok, Reels and Shorts, with video sizes for each platform. `OSS`
+- [Safe zone checker](https://editin.app/tools/safe-zones?utm_source=github&utm_medium=awesome&utm_campaign=awesome-video-editing) - Put your own picture or video in a TikTok, Reels or Shorts frame and see what the buttons cover. `Free`
 - [FFmpeg documentation](https://ffmpeg.org/documentation.html) - The full list of FFmpeg options and filters. `Free`
 
 ## Contribute
