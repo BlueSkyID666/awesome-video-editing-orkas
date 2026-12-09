@@ -45,6 +45,7 @@ Something is missing? Read the [contribution guide](contributing.md) and open a 
 - [Flowblade](https://github.com/jliljebl/flowblade) - A fast multitrack editor for Linux. `OSS`
 - [Pitivi](https://www.pitivi.org) - A clean, simple editor for Linux. `OSS`
 - [Blender](https://www.blender.org) - The 3D app also has a video sequence editor. `OSS`
+- [Orkas (VideoStudio)](https://orkas.ai/agents/video-studio/?source=gh_editinvideo) - Trim and reframe existing footage, add captions, and export an MP4 from the desktop app. Optional generation services may cost extra. `Free plan`
 
 ## Motion graphics and animation
 
